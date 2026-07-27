@@ -1,0 +1,39 @@
+.export-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.export-button:hover:not(:disabled) {
+  background: #218838;
+  transform: translateY(-1px);
+}
+
+.export-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.export-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 480px) {
+  .export-button span {
+    display: none;
+  }
+
+  .export-button {
+    padding: 10px;
+  }
+}
